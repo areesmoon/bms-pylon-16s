@@ -1,0 +1,13 @@
+# Python build & egg info
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+venv/
+
+# IDE / Editor configurations
+.idea/
+*.iml
+.vscode/
